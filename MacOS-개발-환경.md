@@ -12,6 +12,9 @@ xcode-select --install
   - https://brew.sh
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+# 설치 완료 후 화면의 Next steps: 지시에 따라 아래 명령 수행
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/user/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
 * iTerm2 터미널에서 이미지 보기
   - https://www.iterm2.com/documentation-images.html
