@@ -3,7 +3,7 @@
 ```bash
 xcode-select --install
 ```
-* Home brew 설치
+* Homebrew 설치
   - https://brew.sh/index_ko 참고하여 터미널에서 아래 명령 실행
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -47,6 +47,8 @@ cd fonts
 cd ..
 rm -rf fonts
 ```
+* iTerm2 폰트 설정
+![iterm2_font](https://github.com/spacepro/devenv/raw/master/resource/wiki/iterm2_fonts.png)
 ### Zshell 설치
 * zsh 설치
 ```bash
