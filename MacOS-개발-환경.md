@@ -19,8 +19,9 @@ brew install wget
 * iTerm2 설치
   - https://iterm2.com/downloads.html
 * 커스텀 컬러스킴 적용
-  - iTerm2 > Preferences > Profile > Colors > Color Presets > Import 선택 후 아래 파일 열기
-  - 
+  - 아래 내용을 로컬 파일로 저장 (파일명: Custom.itermcolors)
+    - https://raw.githubusercontent.com/spacepro/devenv/master/mac/iTerm2/Custom.itermcolors
+  - iTerm2 > Preferences > Profile > Colors > Color Presets > Import 선택 후 열기
 * iTerm2 터미널에서 이미지 보기
   - https://www.iterm2.com/documentation-images.html
 ### 필수 폰트 설치
