@@ -1,3 +1,5 @@
+* iTerm2 설치
+  - https://iterm2.com/downloads.html
 * Source code pro 폰트 패밀리 설치
   - https://fonts.google.com/specimen/Source+Code+Pro
   - 다운로드 후 압축풀고 *.ttf 클릭하여 열기 -> 서체관리자 -> 서체설치 클릭
