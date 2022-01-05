@@ -12,6 +12,10 @@ xcode-select --install
 echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/user/.zprofile
 eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
+* coreutils 설치
+```
+brew install coreutils
+```
 * wget 설치
 ```
 brew install wget
