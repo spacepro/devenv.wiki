@@ -138,3 +138,5 @@ Host dgw
 git clone --depth=1 https://github.com/amix/vimrc.git ~/.vim_runtime
 sh ~/.vim_runtime/install_awesome_vimrc.sh
 ```
+* nginx 설치
+  - https://raw.githubusercontent.com/spacepro/devenv/master/mac/nginx/nginx-onestop-install-for-m1-mac.sh
