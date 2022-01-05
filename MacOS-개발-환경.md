@@ -141,3 +141,5 @@ sh ~/.vim_runtime/install_awesome_vimrc.sh
 * nginx 빌드 & 설치
   - 로컬에 아래 스크립트 다운로드 후 실행
   - https://raw.githubusercontent.com/spacepro/devenv/master/mac/nginx/nginx-onestop-install-for-m1-mac.sh
+* JDK 설치
+  - https://adoptium.net/releases.html?variant=openjdk8
