@@ -50,3 +50,7 @@ brew install zsh
 sh -c "$(wget -O- https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 omz update
 ```
+* powerline 커스텀 테마 설치
+  - 하단 사이트 참고
+  - https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh
+
