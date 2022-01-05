@@ -5,13 +5,11 @@
   - https://www.nerdfonts.com
   - Hack Nerd 폰트 찾아서 다운로드
 * Xcode Command line 설치
-  - 터미널 열고 아래 명령 수행
 ```bash
 xcode-select --install
 ```
 * Home brew 설치
   - https://brew.sh
-  - 터미널 열고 아래 명령 붙여넣고 실행
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
