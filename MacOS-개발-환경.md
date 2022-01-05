@@ -93,3 +93,27 @@ POWERLEVEL9K_MODE='awesome-fontconfig'
 POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context dir rbenv vcs status)
 ZSH_THEME="powerlevel9k/powerlevel9k"
 ```
+### ssh config 생성
+  - mkdir ~/.ssh && vi ~/.ssh/config 아래 내용으로 저장
+  - 이후 아래 커멘드로 쉽게 접속 가능
+    - $ ssh ncon 
+```
+Host vm
+  HostName centos.vm
+  User xxxxx
+  ControlMaster auto
+  ControlPath ~/.ssh/%r@%h-%p
+  ControlPersist 24h
+Host ncon
+  HostName ncon1.xxxsystem.com
+  User xxxxx
+  ControlMaster auto
+  ControlPath ~/.ssh/%r@%h-%p
+  ControlPersist 24h
+Host dgw
+  HostName dgw01.xxxsystem.com
+  User xxxxx
+  ControlMaster auto
+  ControlPath ~/.ssh/%r@%h-%p
+  ControlPersist 24h
+```
