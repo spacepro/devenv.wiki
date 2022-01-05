@@ -54,11 +54,42 @@ brew install zsh
 sh -c "$(wget -O- https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 omz update
 ```
-* powerline 커스텀 테마 설치
-  - 하단 사이트 참고
-  - https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh
-* zsh 플러그인 매니저 설치
+* antigen 설치 (plugin manager)
   - https://github.com/zsh-users/antigen
 ```bash
 brew install antigen
+# install path: /opt/homebrew/share/antigen/antigen.zsh
+```
+* powerline 커스텀 테마 설치
+  - 하단 사이트 **Option 4: Install for antigen** 참고
+  - https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-4-install-for-antigen
+### .zshrc 결과
+```bash
+
+export ZSH="$HOME/.oh-my-zsh"
+export TERM="xterm-256color"
+
+# plugins
+source /opt/homebrew/share/antigen/antigen.zsh
+antigen use oh-my-zsh
+antigen bundle git
+antigen bundle heroku
+antigen bundle pip
+antigen bundle lein
+antigen bundle command-not-found
+antigen bundle zsh-users/zsh-syntax-highlighting
+antigen bundle zsh-users/zsh-autosuggestions
+antigen bundle djui/alias-tips
+
+# powerlevel9
+POWERLEVEL9K_INSTALLATION_PATH=$ANTIGEN_BUNDLES/bhilburn/powerlevel9k
+antigen theme bhilburn/powerlevel9k powerlevel9k
+antigen apply
+
+# custom theme
+POWERLEVEL9K_DISABLE_PROMPT=true
+POWERLEVEL9K_DISABLE_RPROMPT=true
+POWERLEVEL9K_MODE='awesome-fontconfig'
+POWERLEVEL9K_LEFT_PROMPT_ELEMENTS=(context dir rbenv vcs status)
+ZSH_THEME="powerlevel9k/powerlevel9k"
 ```
