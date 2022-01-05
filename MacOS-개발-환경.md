@@ -138,5 +138,6 @@ Host dgw
 git clone --depth=1 https://github.com/amix/vimrc.git ~/.vim_runtime
 sh ~/.vim_runtime/install_awesome_vimrc.sh
 ```
-* nginx 설치
+* nginx 빌드 & 설치
+  - 로컬에 아래 스크립트 다운로드 후 실행
   - https://raw.githubusercontent.com/spacepro/devenv/master/mac/nginx/nginx-onestop-install-for-m1-mac.sh
