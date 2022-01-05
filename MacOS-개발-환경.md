@@ -144,3 +144,5 @@ sh ~/.vim_runtime/install_awesome_vimrc.sh
 * JDK 설치
   - LTS버전중 tar.gz을 받아 원하는 위치에 압축 해제
   - https://adoptium.net/releases.html?variant=openjdk8
+* NVM (Node Version Manager) 설치
+  - https://github.com/nvm-sh/nvm
