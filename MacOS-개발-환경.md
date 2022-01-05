@@ -121,3 +121,12 @@ Host dgw
   ControlPath ~/.ssh/%r@%h-%p
   ControlPersist 24h
 ```
+### 유용한 툴 설치
+* scm breeze 설치 (easy git commands)
+  - https://github.com/scmbreeze/scm_breeze
+  - 설치 완료 후 alias사용시(예, ll) 오류 조치법
+  - /Users/user/.scm_breeze/lib/git/shell_shortcuts.sh 열고 아래와 같이 수정
+```
+    - 119:    ll_command=(\gls --group-directories-first) # ls -> gls 수정
+    - 122:    ll_command=(\gls) # ls -> gls 수정
+```
