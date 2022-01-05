@@ -18,6 +18,9 @@ brew install wget
 ```
 * iTerm2 설치
   - https://iterm2.com/downloads.html
+* 커스텀 컬러스킴 적용
+  - iTerm2 > Preferences > Profile > Colors > Color Presets > Import 선택 후 아래 파일 열기
+  - 
 * iTerm2 터미널에서 이미지 보기
   - https://www.iterm2.com/documentation-images.html
 ### 필수 폰트 설치
@@ -53,4 +56,8 @@ omz update
 * powerline 커스텀 테마 설치
   - 하단 사이트 참고
   - https://github.com/Powerlevel9k/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh
-
+* zsh 플러그인 매니저 설치
+  - https://github.com/zsh-users/antigen
+```bash
+brew install antigen
+```
