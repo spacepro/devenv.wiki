@@ -20,6 +20,10 @@ brew install coreutils
 ```
 brew install wget
 ```
+* pkg-config 설치
+```
+brew install pkg-config
+```
 * iTerm2 설치
   - https://iterm2.com/downloads.html
 * 커스텀 컬러스킴 적용
@@ -147,3 +151,12 @@ sh ~/.vim_runtime/install_awesome_vimrc.sh
   - https://adoptium.net/releases.html?variant=openjdk8
 * NVM (Node Version Manager) 설치
   - https://github.com/nvm-sh/nvm
+### Rancher Desktop 설치 (Docker Desktop 대안)
+* 아래 사이트에서 ```Rancher.Desktop-0.7.1.aarch64.dmg``` 파일 다운로드
+  - https://rancherdesktop.io
+* rancher desktop 앱 실행전 아래 명령 수행
+```
+sudo mkdir /usr/local/bin
+sudo chown -R $(whoami) /usr/local/bin
+```
+* 앱이 실행되면 좌측 Supporting Utilities탭 선택 후 심볼릭 링크 생성 체크
