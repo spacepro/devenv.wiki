@@ -29,13 +29,13 @@ brew install wget
 * iTerm2 터미널에서 이미지 보기
   - https://www.iterm2.com/documentation-images.html
 ### 필수 폰트 설치
-* Source code pro 폰트 패밀리 설치
+* Source code pro 패밀리 설치
   - https://fonts.google.com/specimen/Source+Code+Pro
   - 다운로드 후 압축풀고 *.ttf 클릭하여 열기 -> 서체관리자 -> 서체설치 클릭
-* Hack Nerd 폰트 설치
+* Hack Nerd 설치
   - https://www.nerdfonts.com
   - Hack Nerd 폰트 찾아서 다운로드
-* Powerline 폰트 설치
+* Powerline 설치
   - https://github.com/powerline/fonts
 ```bash
 # clone
@@ -47,7 +47,7 @@ cd fonts
 cd ..
 rm -rf fonts
 ```
-* iTerm2 폰트 설정
+* iTerm2 폰트 설정하기
 ![iterm2_font](https://github.com/spacepro/devenv/raw/master/resource/wiki/iterm2_fonts.png)
 ### Zshell 설치
 * zsh 설치
@@ -101,7 +101,7 @@ ZSH_THEME="powerlevel9k/powerlevel9k"
 ```
 ### ssh config 생성
   - mkdir ~/.ssh && vi ~/.ssh/config 아래 내용으로 저장
-  - 이후 아래 커멘드로 쉽게 접속 가능
+  - 이후 아래 커멘드로 쉽게 접속 가능하며 yubikey 하루 한번만 인증하면 됨
     - $ ssh ncon 
 ```
 Host vm
