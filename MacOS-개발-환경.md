@@ -54,6 +54,10 @@ cd fonts
 # clean-up a bit
 cd ..
 rm -rf fonts
+
+# Powerline Extra Symbols 다운로드 & 설치
+wget https://github.com/ryanoasis/powerline-extra-symbols/blob/master/PowerlineExtraSymbols.otf
+# Finder에서 클릭 -> 서체관리자 -> 설치
 ```
 * iTerm2 폰트 설정하기
 ![iterm2_font](https://github.com/spacepro/devenv/raw/master/resource/wiki/iterm2_fonts.png)
