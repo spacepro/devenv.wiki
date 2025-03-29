@@ -4,7 +4,7 @@
 xcode-select --install
 ```
 * Homebrew 설치
-  - https://brew.sh/index_ko 참고하여 터미널에서 아래 명령 실행
+  - https://brew.sh/ko 참고하여 터미널에서 아래 명령 실행
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
