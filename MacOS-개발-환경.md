@@ -40,6 +40,9 @@ brew install pkg-config
 * Hack Nerd 설치
   - https://www.nerdfonts.com
   - Hack Nerd 폰트 찾아서 다운로드
+```bash
+brew install font-hack-nerd-font
+```
 * Powerline 설치
   - https://github.com/powerline/fonts
 ```bash
