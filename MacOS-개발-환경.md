@@ -62,11 +62,8 @@ wget https://github.com/ryanoasis/powerline-extra-symbols/blob/master/PowerlineE
 * iTerm2 폰트 설정하기
 ![iterm2_font](https://github.com/spacepro/devenv/raw/master/resource/wiki/iterm2_fonts.png)
 ### Zshell 설치
-* zsh 설치
-```bash
-brew install zsh
-```
-* oh-my-zsh 설치 & 업데이트
+* 기본적으로 설치되어 있음
+### oh-my-zsh 설치 & 업데이트
   - https://github.com/ohmyzsh/ohmyzsh 참고하여 아래 명령 실행
 ```bash
 sh -c "$(wget -O- https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
