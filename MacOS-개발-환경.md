@@ -1,5 +1,5 @@
 ### 필수 툴 설치
-* Xcode Command line 설치
+* ~Xcode Command line 설치~ (기본 설치됨)
 ```bash
 xcode-select --install
 ```
